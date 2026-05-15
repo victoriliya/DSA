@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\bin\Debug\net8.0\10.BalancedParenthesis.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\bin\Debug\net8.0\10.BalancedParenthesis.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\bin\Debug\net8.0\10.BalancedParenthesis.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\bin\Debug\net8.0\10.BalancedParenthesis.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\bin\Debug\net8.0\10.BalancedParenthesis.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\obj\Debug\net8.0\10.BalancedParenthesis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\obj\Debug\net8.0\10.BalancedParenthesis.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\obj\Debug\net8.0\10.BalancedParenthesis.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\obj\Debug\net8.0\10.BalancedParenthesis.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\obj\Debug\net8.0\10.BalancedParenthesis.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\obj\Debug\net8.0\refint\10.BalancedParenthesis.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\obj\Debug\net8.0\10.BalancedParenthesis.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\obj\Debug\net8.0\10.BalancedParenthesis.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.BalancedParenthesis\obj\Debug\net8.0\ref\10.BalancedParenthesis.dll

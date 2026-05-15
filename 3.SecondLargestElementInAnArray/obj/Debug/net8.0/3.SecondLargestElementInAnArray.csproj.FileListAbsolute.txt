@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\bin\Debug\net8.0\3.SecondLargestElementInAnArray.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\bin\Debug\net8.0\3.SecondLargestElementInAnArray.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\bin\Debug\net8.0\3.SecondLargestElementInAnArray.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\bin\Debug\net8.0\3.SecondLargestElementInAnArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\bin\Debug\net8.0\3.SecondLargestElementInAnArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\obj\Debug\net8.0\3.SecondLargestElementInAnArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\obj\Debug\net8.0\3.SecondLargestElementInAnArray.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\obj\Debug\net8.0\3.SecondLargestElementInAnArray.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\obj\Debug\net8.0\3.SecondLargestElementInAnArray.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\obj\Debug\net8.0\3.SecondLargestElementInAnArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\obj\Debug\net8.0\refint\3.SecondLargestElementInAnArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\obj\Debug\net8.0\3.SecondLargestElementInAnArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\obj\Debug\net8.0\3.SecondLargestElementInAnArray.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.SecondLargestElementInAnArray\obj\Debug\net8.0\ref\3.SecondLargestElementInAnArray.dll

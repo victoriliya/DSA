@@ -1,0 +1,774 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E71972A3-A56D-4333-85AC-FD8A41AD0FF8}|10.BalancedParenthesis\\10.BalancedParenthesis.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\10.balancedparenthesis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E71972A3-A56D-4333-85AC-FD8A41AD0FF8}|10.BalancedParenthesis\\10.BalancedParenthesis.csproj|solutionrelative:10.balancedparenthesis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B953BD1-6FA1-45A3-A2A7-E88B8D6F55B9}|9.SubsetSumProblem\\9.SubsetSumProblem.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\9.subsetsumproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B953BD1-6FA1-45A3-A2A7-E88B8D6F55B9}|9.SubsetSumProblem\\9.SubsetSumProblem.csproj|solutionrelative:9.subsetsumproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B953BD1-6FA1-45A3-A2A7-E88B8D6F55B9}|9.SubsetSumProblem\\9.SubsetSumProblem.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\9.subsetsumproblem\\9.subsetsumproblem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2B953BD1-6FA1-45A3-A2A7-E88B8D6F55B9}|9.SubsetSumProblem\\9.SubsetSumProblem.csproj|solutionrelative:9.subsetsumproblem\\9.subsetsumproblem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93172139-AE5D-45CA-BF21-D5F604CEADB5}|26.MaxIndexDiff\\26.MaxIndexDiff.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\26.maxindexdiff\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93172139-AE5D-45CA-BF21-D5F604CEADB5}|26.MaxIndexDiff\\26.MaxIndexDiff.csproj|solutionrelative:26.maxindexdiff\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0B3A3F3-3198-4D65-9EED-C1E383637071}|25.MaximumAppearingElements\\25.MaximumAppearingElements.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\25.maximumappearingelements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0B3A3F3-3198-4D65-9EED-C1E383637071}|25.MaximumAppearingElements\\25.MaximumAppearingElements.csproj|solutionrelative:25.maximumappearingelements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046FA3F-9FC6-42CF-998D-7BE4FAAAD748}|23.MinimiumFlips\\23.MinimiumFlips.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\23.minimiumflips\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046FA3F-9FC6-42CF-998D-7BE4FAAAD748}|23.MinimiumFlips\\23.MinimiumFlips.csproj|solutionrelative:23.minimiumflips\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719E8F57-5DF0-473D-838B-D175B9A79576}|24.EquilibriumPoint\\24.EquilibriumPoint.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\24.equilibriumpoint\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719E8F57-5DF0-473D-838B-D175B9A79576}|24.EquilibriumPoint\\24.EquilibriumPoint.csproj|solutionrelative:24.equilibriumpoint\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D69BC1A-3E5C-49C1-B6EB-D0669312286E}|22.PrefixSum\\22.PrefixSum.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\22.prefixsum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D69BC1A-3E5C-49C1-B6EB-D0669312286E}|22.PrefixSum\\22.PrefixSum.csproj|solutionrelative:22.prefixsum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{034ECA01-DC23-44B2-A1FC-A56B598AADE3}|19.MajorityElement\\19.MajorityElement.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\19.majorityelement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{034ECA01-DC23-44B2-A1FC-A56B598AADE3}|19.MajorityElement\\19.MajorityElement.csproj|solutionrelative:19.majorityelement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AD0285-D54A-4118-A6ED-100C4250AA7D}|20.MaximunThreeConsecutiveEl\\20.MaximunThreeConsecutiveEl.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\20.maximunthreeconsecutiveel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65AD0285-D54A-4118-A6ED-100C4250AA7D}|20.MaximunThreeConsecutiveEl\\20.MaximunThreeConsecutiveEl.csproj|solutionrelative:20.maximunthreeconsecutiveel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28001B82-07CD-4C72-8237-978E74330BA6}|21.SubArrayWithGivenSum\\21.SubArrayWithGivenSum.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\21.subarraywithgivensum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28001B82-07CD-4C72-8237-978E74330BA6}|21.SubArrayWithGivenSum\\21.SubArrayWithGivenSum.csproj|solutionrelative:21.subarraywithgivensum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7190A933-F4CA-463C-A67D-805066FE8545}|16.MaximumSubArraySum\\16.MaximumSubArraySum.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\16.maximumsubarraysum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7190A933-F4CA-463C-A67D-805066FE8545}|16.MaximumSubArraySum\\16.MaximumSubArraySum.csproj|solutionrelative:16.maximumsubarraysum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB8FD52D-3EE3-4AD8-9422-D64FA45AE81D}|18.MaxCircularSubArray\\18.MaxCircularSubArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\18.maxcircularsubarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB8FD52D-3EE3-4AD8-9422-D64FA45AE81D}|18.MaxCircularSubArray\\18.MaxCircularSubArray.csproj|solutionrelative:18.maxcircularsubarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CC652B-3689-4A44-98AD-D339827485FA}|17.LongestEvenOddSubArray\\17.LongestEvenOddSubArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\17.longestevenoddsubarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CC652B-3689-4A44-98AD-D339827485FA}|17.LongestEvenOddSubArray\\17.LongestEvenOddSubArray.csproj|solutionrelative:17.longestevenoddsubarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A954EAEE-FF8E-4339-8642-A3434483E97A}|6.GenerateSubSet\\6.GenerateSubSet.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\6.generatesubset\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A954EAEE-FF8E-4339-8642-A3434483E97A}|6.GenerateSubSet\\6.GenerateSubSet.csproj|solutionrelative:6.generatesubset\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0595B70-786C-4272-B9A1-E72F5C13DD1F}|15.TrappingRainProblem\\15.TrappingRainProblem.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\15.trappingrainproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0595B70-786C-4272-B9A1-E72F5C13DD1F}|15.TrappingRainProblem\\15.TrappingRainProblem.csproj|solutionrelative:15.trappingrainproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45837529-E8BE-41D0-B181-414CE0033E0C}|13.BuyAndSellStock\\14.BuyAndSellStock.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\13.buyandsellstock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45837529-E8BE-41D0-B181-414CE0033E0C}|13.BuyAndSellStock\\14.BuyAndSellStock.csproj|solutionrelative:13.buyandsellstock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17251F0E-42E1-4FF3-888D-C1DC8BF2EB58}|11.MaximumDifferenceProblemWithOrder\\11.MaximumDifferenceProblemWithOrder.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\11.maximumdifferenceproblemwithorder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17251F0E-42E1-4FF3-888D-C1DC8BF2EB58}|11.MaximumDifferenceProblemWithOrder\\11.MaximumDifferenceProblemWithOrder.csproj|solutionrelative:11.maximumdifferenceproblemwithorder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C27DA09E-BF6E-4838-B3ED-43A1D9001AFC}|13.StockBuyAndSellProblem\\13.StockBuyAndSellProblem.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\13.stockbuyandsellproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C27DA09E-BF6E-4838-B3ED-43A1D9001AFC}|13.StockBuyAndSellProblem\\13.StockBuyAndSellProblem.csproj|solutionrelative:13.stockbuyandsellproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77D7488-F114-4A2D-BC16-80507B06D8A2}|12.FrequenciesInASortedArray\\12.FrequenciesInASortedArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\12.frequenciesinasortedarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77D7488-F114-4A2D-BC16-80507B06D8A2}|12.FrequenciesInASortedArray\\12.FrequenciesInASortedArray.csproj|solutionrelative:12.frequenciesinasortedarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{538C2667-CBFF-40CC-A907-193452F7B291}|12.FrequencyInSortedArray\\12.FrequencyInSortedArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\12.frequencyinsortedarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{538C2667-CBFF-40CC-A907-193452F7B291}|12.FrequencyInSortedArray\\12.FrequencyInSortedArray.csproj|solutionrelative:12.frequencyinsortedarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E057F961-F30A-4D55-9C86-DAA19DE7267C}|9.RotateAnArrayByN\\9.RotateAnArrayByN.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\9.rotateanarraybyn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E057F961-F30A-4D55-9C86-DAA19DE7267C}|9.RotateAnArrayByN\\9.RotateAnArrayByN.csproj|solutionrelative:9.rotateanarraybyn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{646C0A29-0C09-4CF4-9A15-32352714ACC9}|8.RotateAnArrayByOne\\8.RotateAnArrayByOne.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\8.rotateanarraybyone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{646C0A29-0C09-4CF4-9A15-32352714ACC9}|8.RotateAnArrayByOne\\8.RotateAnArrayByOne.csproj|solutionrelative:8.rotateanarraybyone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2725568B-1DCF-41A9-AFA3-832CE3212B85}|7.MoveZerosToTheEnd\\7.MoveZerosToTheEnd.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\7.movezerostotheend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2725568B-1DCF-41A9-AFA3-832CE3212B85}|7.MoveZerosToTheEnd\\7.MoveZerosToTheEnd.csproj|solutionrelative:7.movezerostotheend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D158A454-0E7F-47BF-A915-296C1F415951}|6.RemoveDuplicatesFromASortedArray\\6.RemoveDuplicatesFromASortedArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\6.removeduplicatesfromasortedarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D158A454-0E7F-47BF-A915-296C1F415951}|6.RemoveDuplicatesFromASortedArray\\6.RemoveDuplicatesFromASortedArray.csproj|solutionrelative:6.removeduplicatesfromasortedarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A1AD6E-933F-4E0A-994C-8871BE3121E0}|5.ReverseAnArray\\5.ReverseAnArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\5.reverseanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1A1AD6E-933F-4E0A-994C-8871BE3121E0}|5.ReverseAnArray\\5.ReverseAnArray.csproj|solutionrelative:5.reverseanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7635CF6-A9E4-4030-A8F7-A5D53C080F45}|4.CheckIfAnArrayIsSorted\\4.CheckIfAnArrayIsSorted.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\4.checkifanarrayissorted\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7635CF6-A9E4-4030-A8F7-A5D53C080F45}|4.CheckIfAnArrayIsSorted\\4.CheckIfAnArrayIsSorted.csproj|solutionrelative:4.checkifanarrayissorted\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D1766C-4880-41F9-91DF-5481A6CE08DA}|3.SecondLargestElementInAnArray\\3.SecondLargestElementInAnArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\3.secondlargestelementinanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D1766C-4880-41F9-91DF-5481A6CE08DA}|3.SecondLargestElementInAnArray\\3.SecondLargestElementInAnArray.csproj|solutionrelative:3.secondlargestelementinanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602E6C76-C8AD-4DC8-875C-1C03C732C419}|2.LargestElementInAnArray\\2.LargestElementInAnArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\2.largestelementinanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602E6C76-C8AD-4DC8-875C-1C03C732C419}|2.LargestElementInAnArray\\2.LargestElementInAnArray.csproj|solutionrelative:2.largestelementinanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A4F6AD-7B5F-4598-B72F-538609EECE1F}|1.OperationsInArray\\1.OperationsInArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\1.operationsinarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A4F6AD-7B5F-4598-B72F-538609EECE1F}|1.OperationsInArray\\1.OperationsInArray.csproj|solutionrelative:1.operationsinarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF94140-7F3E-4AD2-87A0-C9BC2EE30C35}|10.PrintingAllPermutation\\10.PrintingAllPermutation.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\10.printingallpermutation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF94140-7F3E-4AD2-87A0-C9BC2EE30C35}|10.PrintingAllPermutation\\10.PrintingAllPermutation.csproj|solutionrelative:10.printingallpermutation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAAA3A7C-C32E-44E6-9033-691E55887DDB}|1.PrintNTo1\\1.PrintNTo1.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\1.printnto1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAAA3A7C-C32E-44E6-9033-691E55887DDB}|1.PrintNTo1\\1.PrintNTo1.csproj|solutionrelative:1.printnto1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACF4E70F-39CB-403B-877D-297851B1AE1D}|7.TowerOfHanoi\\7.TowerOfHanoi.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\7.towerofhanoi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACF4E70F-39CB-403B-877D-297851B1AE1D}|7.TowerOfHanoi\\7.TowerOfHanoi.csproj|solutionrelative:7.towerofhanoi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA65EB0-A9E2-4A62-AF84-64BF02E3710B}|8.JosephusProblem\\8.JosephusProblem.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\8.josephusproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADA65EB0-A9E2-4A62-AF84-64BF02E3710B}|8.JosephusProblem\\8.JosephusProblem.csproj|solutionrelative:8.josephusproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F111B0D-EF23-4B20-A661-E758F2EB2EC1}|5.RopeCuttingProblem\\5.RopeCuttingProblem.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\5.ropecuttingproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F111B0D-EF23-4B20-A661-E758F2EB2EC1}|5.RopeCuttingProblem\\5.RopeCuttingProblem.csproj|solutionrelative:5.ropecuttingproblem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2469696-4076-485F-9997-83C92C31B18D}|4.SumOfDigitsUsingRecursion\\4.SumOfDigitsUsingRecursion.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\4.sumofdigitsusingrecursion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2469696-4076-485F-9997-83C92C31B18D}|4.SumOfDigitsUsingRecursion\\4.SumOfDigitsUsingRecursion.csproj|solutionrelative:4.sumofdigitsusingrecursion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D70BA80-9A7F-4C90-83B8-DA0EF62D0343}|3.PelindromCheck\\3.PelindromCheck.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\3.pelindromcheck\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D70BA80-9A7F-4C90-83B8-DA0EF62D0343}|3.PelindromCheck\\3.PelindromCheck.csproj|solutionrelative:3.pelindromcheck\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01B2663-F3DE-4050-A261-C2B4ABD349BF}|2.NaturalNumberSum\\2.NaturalNumberSum.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\2.naturalnumbersum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01B2663-F3DE-4050-A261-C2B4ABD349BF}|2.NaturalNumberSum\\2.NaturalNumberSum.csproj|solutionrelative:2.naturalnumbersum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0940A20-D045-4BF9-8BC9-EA51D5ABE6B1}|3.FactorialOfANumber\\3.FactorialOfANumber.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\3.factorialofanumber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0940A20-D045-4BF9-8BC9-EA51D5ABE6B1}|3.FactorialOfANumber\\3.FactorialOfANumber.csproj|solutionrelative:3.factorialofanumber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0951A6A-0056-4D3E-83A0-3B9B0826E95F}|2.PelindromeNumbers\\2.PelindromeNumbers.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\2.pelindromenumbers\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0951A6A-0056-4D3E-83A0-3B9B0826E95F}|2.PelindromeNumbers\\2.PelindromeNumbers.csproj|solutionrelative:2.pelindromenumbers\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{109C2642-ECF8-428B-9F4C-24EF2DE899DA}|1.Mathematics\\1.CountDigits\\1.CountDigits.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\1.mathematics\\1.countdigits\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{109C2642-ECF8-428B-9F4C-24EF2DE899DA}|1.Mathematics\\1.CountDigits\\1.CountDigits.csproj|solutionrelative:1.mathematics\\1.countdigits\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\CountDigits\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CountDigits\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\Da\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Da\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\1.Mathematics\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:1.Mathematics\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97A98A44-28D7-4540-BB17-1369181DC51F}|10.LeaderInAnArray\\10.LeadersInAnArray.csproj|c:\\users\\viliya\\desktop\\datastructureandalgorithm\\10.leaderinanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97A98A44-28D7-4540-BB17-1369181DC51F}|10.LeaderInAnArray\\10.LeadersInAnArray.csproj|solutionrelative:10.leaderinanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 213,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1868876116:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1972725675:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "9.SubsetSumProblem",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\9.SubsetSumProblem\\9.SubsetSumProblem.csproj",
+              "RelativeDocumentMoniker": "9.SubsetSumProblem\\9.SubsetSumProblem.csproj",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\9.SubsetSumProblem\\9.SubsetSumProblem.csproj",
+              "RelativeToolTip": "9.SubsetSumProblem\\9.SubsetSumProblem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-20T20:06:27.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\10.BalancedParenthesis\\Program.cs",
+              "RelativeDocumentMoniker": "10.BalancedParenthesis\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\10.BalancedParenthesis\\Program.cs",
+              "RelativeToolTip": "10.BalancedParenthesis\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T20:06:11.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\26.MaxIndexDiff\\Program.cs",
+              "RelativeDocumentMoniker": "26.MaxIndexDiff\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\26.MaxIndexDiff\\Program.cs",
+              "RelativeToolTip": "26.MaxIndexDiff\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T06:44:25.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\24.EquilibriumPoint\\Program.cs",
+              "RelativeDocumentMoniker": "24.EquilibriumPoint\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\24.EquilibriumPoint\\Program.cs",
+              "RelativeToolTip": "24.EquilibriumPoint\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:41:59.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\23.MinimiumFlips\\Program.cs",
+              "RelativeDocumentMoniker": "23.MinimiumFlips\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\23.MinimiumFlips\\Program.cs",
+              "RelativeToolTip": "23.MinimiumFlips\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T20:57:19.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\22.PrefixSum\\Program.cs",
+              "RelativeDocumentMoniker": "22.PrefixSum\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\22.PrefixSum\\Program.cs",
+              "RelativeToolTip": "22.PrefixSum\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T20:02:22.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\21.SubArrayWithGivenSum\\Program.cs",
+              "RelativeDocumentMoniker": "21.SubArrayWithGivenSum\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\21.SubArrayWithGivenSum\\Program.cs",
+              "RelativeToolTip": "21.SubArrayWithGivenSum\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T04:52:55.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\20.MaximunThreeConsecutiveEl\\Program.cs",
+              "RelativeDocumentMoniker": "20.MaximunThreeConsecutiveEl\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\20.MaximunThreeConsecutiveEl\\Program.cs",
+              "RelativeToolTip": "20.MaximunThreeConsecutiveEl\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T04:03:01.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\9.SubsetSumProblem\\Program.cs",
+              "RelativeDocumentMoniker": "9.SubsetSumProblem\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\9.SubsetSumProblem\\Program.cs",
+              "RelativeToolTip": "9.SubsetSumProblem\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T12:14:58.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\25.MaximumAppearingElements\\Program.cs",
+              "RelativeDocumentMoniker": "25.MaximumAppearingElements\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\25.MaximumAppearingElements\\Program.cs",
+              "RelativeToolTip": "25.MaximumAppearingElements\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:43:01.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\19.MajorityElement\\Program.cs",
+              "RelativeDocumentMoniker": "19.MajorityElement\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\19.MajorityElement\\Program.cs",
+              "RelativeToolTip": "19.MajorityElement\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:15:16.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\18.MaxCircularSubArray\\Program.cs",
+              "RelativeDocumentMoniker": "18.MaxCircularSubArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\18.MaxCircularSubArray\\Program.cs",
+              "RelativeToolTip": "18.MaxCircularSubArray\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwD4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T09:49:26.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\17.LongestEvenOddSubArray\\Program.cs",
+              "RelativeDocumentMoniker": "17.LongestEvenOddSubArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\17.LongestEvenOddSubArray\\Program.cs",
+              "RelativeToolTip": "17.LongestEvenOddSubArray\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:44:45.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\16.MaximumSubArraySum\\Program.cs",
+              "RelativeDocumentMoniker": "16.MaximumSubArraySum\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\16.MaximumSubArraySum\\Program.cs",
+              "RelativeToolTip": "16.MaximumSubArraySum\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T19:35:09.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\15.TrappingRainProblem\\Program.cs",
+              "RelativeDocumentMoniker": "15.TrappingRainProblem\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\15.TrappingRainProblem\\Program.cs",
+              "RelativeToolTip": "15.TrappingRainProblem\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAjwEIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T20:03:51.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\12.FrequenciesInASortedArray\\Program.cs",
+              "RelativeDocumentMoniker": "12.FrequenciesInASortedArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\12.FrequenciesInASortedArray\\Program.cs",
+              "RelativeToolTip": "12.FrequenciesInASortedArray\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:57:19.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\12.FrequencyInSortedArray\\Program.cs",
+              "RelativeDocumentMoniker": "12.FrequencyInSortedArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\12.FrequencyInSortedArray\\Program.cs",
+              "RelativeToolTip": "12.FrequencyInSortedArray\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T07:09:51.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\11.MaximumDifferenceProblemWithOrder\\Program.cs",
+              "RelativeDocumentMoniker": "11.MaximumDifferenceProblemWithOrder\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\11.MaximumDifferenceProblemWithOrder\\Program.cs",
+              "RelativeToolTip": "11.MaximumDifferenceProblemWithOrder\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:38:18.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\10.LeaderInAnArray\\Program.cs",
+              "RelativeDocumentMoniker": "10.LeaderInAnArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\10.LeaderInAnArray\\Program.cs",
+              "RelativeToolTip": "10.LeaderInAnArray\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:25:17.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\6.GenerateSubSet\\Program.cs",
+              "RelativeDocumentMoniker": "6.GenerateSubSet\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\6.GenerateSubSet\\Program.cs",
+              "RelativeToolTip": "6.GenerateSubSet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:49:41.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\13.StockBuyAndSellProblem\\Program.cs",
+              "RelativeDocumentMoniker": "13.StockBuyAndSellProblem\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\13.StockBuyAndSellProblem\\Program.cs",
+              "RelativeToolTip": "13.StockBuyAndSellProblem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T06:00:52.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\13.BuyAndSellStock\\Program.cs",
+              "RelativeDocumentMoniker": "13.BuyAndSellStock\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\13.BuyAndSellStock\\Program.cs",
+              "RelativeToolTip": "13.BuyAndSellStock\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwEUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:32:40.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\9.RotateAnArrayByN\\Program.cs",
+              "RelativeDocumentMoniker": "9.RotateAnArrayByN\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\9.RotateAnArrayByN\\Program.cs",
+              "RelativeToolTip": "9.RotateAnArrayByN\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T22:17:25.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\8.RotateAnArrayByOne\\Program.cs",
+              "RelativeDocumentMoniker": "8.RotateAnArrayByOne\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\8.RotateAnArrayByOne\\Program.cs",
+              "RelativeToolTip": "8.RotateAnArrayByOne\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T20:31:20.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\7.MoveZerosToTheEnd\\Program.cs",
+              "RelativeDocumentMoniker": "7.MoveZerosToTheEnd\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\7.MoveZerosToTheEnd\\Program.cs",
+              "RelativeToolTip": "7.MoveZerosToTheEnd\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwDYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T19:16:40.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\6.RemoveDuplicatesFromASortedArray\\Program.cs",
+              "RelativeDocumentMoniker": "6.RemoveDuplicatesFromASortedArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\6.RemoveDuplicatesFromASortedArray\\Program.cs",
+              "RelativeToolTip": "6.RemoveDuplicatesFromASortedArray\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:34:09.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\5.ReverseAnArray\\Program.cs",
+              "RelativeDocumentMoniker": "5.ReverseAnArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\5.ReverseAnArray\\Program.cs",
+              "RelativeToolTip": "5.ReverseAnArray\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:02:33.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\4.CheckIfAnArrayIsSorted\\Program.cs",
+              "RelativeDocumentMoniker": "4.CheckIfAnArrayIsSorted\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\4.CheckIfAnArrayIsSorted\\Program.cs",
+              "RelativeToolTip": "4.CheckIfAnArrayIsSorted\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:45:12.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\3.SecondLargestElementInAnArray\\Program.cs",
+              "RelativeDocumentMoniker": "3.SecondLargestElementInAnArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\3.SecondLargestElementInAnArray\\Program.cs",
+              "RelativeToolTip": "3.SecondLargestElementInAnArray\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:56:59.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\2.LargestElementInAnArray\\Program.cs",
+              "RelativeDocumentMoniker": "2.LargestElementInAnArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\2.LargestElementInAnArray\\Program.cs",
+              "RelativeToolTip": "2.LargestElementInAnArray\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:51:40.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\1.OperationsInArray\\Program.cs",
+              "RelativeDocumentMoniker": "1.OperationsInArray\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\1.OperationsInArray\\Program.cs",
+              "RelativeToolTip": "1.OperationsInArray\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:32:56.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\10.PrintingAllPermutation\\Program.cs",
+              "RelativeDocumentMoniker": "10.PrintingAllPermutation\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\10.PrintingAllPermutation\\Program.cs",
+              "RelativeToolTip": "10.PrintingAllPermutation\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T06:03:08.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\7.TowerOfHanoi\\Program.cs",
+              "RelativeDocumentMoniker": "7.TowerOfHanoi\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\7.TowerOfHanoi\\Program.cs",
+              "RelativeToolTip": "7.TowerOfHanoi\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T07:27:31.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\8.JosephusProblem\\Program.cs",
+              "RelativeDocumentMoniker": "8.JosephusProblem\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\8.JosephusProblem\\Program.cs",
+              "RelativeToolTip": "8.JosephusProblem\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:47:58.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\5.RopeCuttingProblem\\Program.cs",
+              "RelativeDocumentMoniker": "5.RopeCuttingProblem\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\5.RopeCuttingProblem\\Program.cs",
+              "RelativeToolTip": "5.RopeCuttingProblem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T08:12:54.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\4.SumOfDigitsUsingRecursion\\Program.cs",
+              "RelativeDocumentMoniker": "4.SumOfDigitsUsingRecursion\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\4.SumOfDigitsUsingRecursion\\Program.cs",
+              "RelativeToolTip": "4.SumOfDigitsUsingRecursion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T08:01:01.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\3.PelindromCheck\\Program.cs",
+              "RelativeDocumentMoniker": "3.PelindromCheck\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\3.PelindromCheck\\Program.cs",
+              "RelativeToolTip": "3.PelindromCheck\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:31:19.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\2.NaturalNumberSum\\Program.cs",
+              "RelativeDocumentMoniker": "2.NaturalNumberSum\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\2.NaturalNumberSum\\Program.cs",
+              "RelativeToolTip": "2.NaturalNumberSum\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T06:17:19.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\1.PrintNTo1\\Program.cs",
+              "RelativeDocumentMoniker": "1.PrintNTo1\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\1.PrintNTo1\\Program.cs",
+              "RelativeToolTip": "1.PrintNTo1\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T05:45:54.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\3.FactorialOfANumber\\Program.cs",
+              "RelativeDocumentMoniker": "3.FactorialOfANumber\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\3.FactorialOfANumber\\Program.cs",
+              "RelativeToolTip": "3.FactorialOfANumber\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBZwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:58:00.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\2.PelindromeNumbers\\Program.cs",
+              "RelativeDocumentMoniker": "2.PelindromeNumbers\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\2.PelindromeNumbers\\Program.cs",
+              "RelativeToolTip": "2.PelindromeNumbers\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBZwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:09:06.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\1.Mathematics\\1.CountDigits\\Program.cs",
+              "RelativeDocumentMoniker": "1.Mathematics\\1.CountDigits\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\1.Mathematics\\1.CountDigits\\Program.cs",
+              "RelativeToolTip": "1.Mathematics\\1.CountDigits\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBZwCkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T11:59:47.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\CountDigits\\Program.cs",
+              "RelativeDocumentMoniker": "CountDigits\\Program.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\CountDigits\\Program.cs",
+              "RelativeToolTip": "CountDigits\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T11:57:26.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\Da\\Class1.cs",
+              "RelativeDocumentMoniker": "Da\\Class1.cs",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\Da\\Class1.cs",
+              "RelativeToolTip": "Da\\Class1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T11:55:19.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\1.Mathematics\\App.config",
+              "RelativeDocumentMoniker": "1.Mathematics\\App.config",
+              "ToolTip": "C:\\Users\\viliya\\Desktop\\DataStructureAndAlgorithm\\1.Mathematics\\App.config",
+              "RelativeToolTip": "1.Mathematics\\App.config",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-02T11:54:48.29Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

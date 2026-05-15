@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\bin\Debug\net8.0\17.LongestEvenOddSubArray.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\bin\Debug\net8.0\17.LongestEvenOddSubArray.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\bin\Debug\net8.0\17.LongestEvenOddSubArray.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\bin\Debug\net8.0\17.LongestEvenOddSubArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\bin\Debug\net8.0\17.LongestEvenOddSubArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\obj\Debug\net8.0\17.LongestEvenOddSubArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\obj\Debug\net8.0\17.LongestEvenOddSubArray.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\obj\Debug\net8.0\17.LongestEvenOddSubArray.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\obj\Debug\net8.0\17.LongestEvenOddSubArray.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\obj\Debug\net8.0\17.LongestEvenOddSubArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\obj\Debug\net8.0\refint\17.LongestEvenOddSubArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\obj\Debug\net8.0\17.LongestEvenOddSubArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\obj\Debug\net8.0\17.LongestEvenOddSubArray.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\17.LongestEvenOddSubArray\obj\Debug\net8.0\ref\17.LongestEvenOddSubArray.dll

@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\bin\Debug\net8.0\24.EquilibriumPoint.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\bin\Debug\net8.0\24.EquilibriumPoint.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\bin\Debug\net8.0\24.EquilibriumPoint.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\bin\Debug\net8.0\24.EquilibriumPoint.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\bin\Debug\net8.0\24.EquilibriumPoint.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\obj\Debug\net8.0\24.EquilibriumPoint.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\obj\Debug\net8.0\24.EquilibriumPoint.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\obj\Debug\net8.0\24.EquilibriumPoint.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\obj\Debug\net8.0\24.EquilibriumPoint.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\obj\Debug\net8.0\24.EquilibriumPoint.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\obj\Debug\net8.0\refint\24.EquilibriumPoint.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\obj\Debug\net8.0\24.EquilibriumPoint.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\obj\Debug\net8.0\24.EquilibriumPoint.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\24.EquilibriumPoint\obj\Debug\net8.0\ref\24.EquilibriumPoint.dll

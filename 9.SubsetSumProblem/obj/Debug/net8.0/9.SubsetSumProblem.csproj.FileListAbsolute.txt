@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\bin\Debug\net8.0\9.SubsetSumProblem.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\bin\Debug\net8.0\9.SubsetSumProblem.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\bin\Debug\net8.0\9.SubsetSumProblem.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\bin\Debug\net8.0\9.SubsetSumProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\bin\Debug\net8.0\9.SubsetSumProblem.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\obj\Debug\net8.0\9.SubsetSumProblem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\obj\Debug\net8.0\9.SubsetSumProblem.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\obj\Debug\net8.0\9.SubsetSumProblem.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\obj\Debug\net8.0\9.SubsetSumProblem.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\obj\Debug\net8.0\9.SubsetSumProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\obj\Debug\net8.0\refint\9.SubsetSumProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\obj\Debug\net8.0\9.SubsetSumProblem.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\obj\Debug\net8.0\9.SubsetSumProblem.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\9.SubsetSumProblem\obj\Debug\net8.0\ref\9.SubsetSumProblem.dll

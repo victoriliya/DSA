@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\bin\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\bin\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\bin\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\bin\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\bin\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\obj\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\obj\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\obj\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\obj\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\obj\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\obj\Debug\net8.0\refint\11.MaximumDifferenceProblemWithOrder.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\obj\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\obj\Debug\net8.0\11.MaximumDifferenceProblemWithOrder.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\11.MaximumDifferenceProblemWithOrder\obj\Debug\net8.0\ref\11.MaximumDifferenceProblemWithOrder.dll

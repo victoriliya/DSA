@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\bin\Debug\net8.0\1.PrintNTo1.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\bin\Debug\net8.0\1.PrintNTo1.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\bin\Debug\net8.0\1.PrintNTo1.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\bin\Debug\net8.0\1.PrintNTo1.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\bin\Debug\net8.0\1.PrintNTo1.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\obj\Debug\net8.0\1.PrintNTo1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\obj\Debug\net8.0\1.PrintNTo1.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\obj\Debug\net8.0\1.PrintNTo1.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\obj\Debug\net8.0\1.PrintNTo1.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\obj\Debug\net8.0\1.PrintNTo1.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\obj\Debug\net8.0\refint\1.PrintNTo1.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\obj\Debug\net8.0\1.PrintNTo1.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\obj\Debug\net8.0\1.PrintNTo1.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.PrintNTo1\obj\Debug\net8.0\ref\1.PrintNTo1.dll

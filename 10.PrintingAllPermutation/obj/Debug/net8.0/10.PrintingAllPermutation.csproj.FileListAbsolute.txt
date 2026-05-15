@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\bin\Debug\net8.0\10.PrintingAllPermutation.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\bin\Debug\net8.0\10.PrintingAllPermutation.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\bin\Debug\net8.0\10.PrintingAllPermutation.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\bin\Debug\net8.0\10.PrintingAllPermutation.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\bin\Debug\net8.0\10.PrintingAllPermutation.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\obj\Debug\net8.0\10.PrintingAllPermutation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\obj\Debug\net8.0\10.PrintingAllPermutation.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\obj\Debug\net8.0\10.PrintingAllPermutation.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\obj\Debug\net8.0\10.PrintingAllPermutation.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\obj\Debug\net8.0\10.PrintingAllPermutation.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\obj\Debug\net8.0\refint\10.PrintingAllPermutation.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\obj\Debug\net8.0\10.PrintingAllPermutation.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\obj\Debug\net8.0\10.PrintingAllPermutation.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\10.PrintingAllPermutation\obj\Debug\net8.0\ref\10.PrintingAllPermutation.dll

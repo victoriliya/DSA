@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\bin\Debug\net8.0\1.CountDigits.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\bin\Debug\net8.0\1.CountDigits.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\bin\Debug\net8.0\1.CountDigits.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\bin\Debug\net8.0\1.CountDigits.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\bin\Debug\net8.0\1.CountDigits.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\obj\Debug\net8.0\1.CountDigits.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\obj\Debug\net8.0\1.CountDigits.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\obj\Debug\net8.0\1.CountDigits.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\obj\Debug\net8.0\1.CountDigits.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\obj\Debug\net8.0\1.CountDigits.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\obj\Debug\net8.0\refint\1.CountDigits.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\obj\Debug\net8.0\1.CountDigits.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\obj\Debug\net8.0\1.CountDigits.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.Mathematics\1.CountDigits\obj\Debug\net8.0\ref\1.CountDigits.dll

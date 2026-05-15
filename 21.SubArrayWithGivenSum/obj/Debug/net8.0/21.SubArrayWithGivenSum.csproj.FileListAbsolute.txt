@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\bin\Debug\net8.0\21.SubArrayWithGivenSum.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\bin\Debug\net8.0\21.SubArrayWithGivenSum.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\bin\Debug\net8.0\21.SubArrayWithGivenSum.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\bin\Debug\net8.0\21.SubArrayWithGivenSum.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\bin\Debug\net8.0\21.SubArrayWithGivenSum.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\obj\Debug\net8.0\21.SubArrayWithGivenSum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\obj\Debug\net8.0\21.SubArrayWithGivenSum.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\obj\Debug\net8.0\21.SubArrayWithGivenSum.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\obj\Debug\net8.0\21.SubArrayWithGivenSum.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\obj\Debug\net8.0\21.SubArrayWithGivenSum.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\obj\Debug\net8.0\refint\21.SubArrayWithGivenSum.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\obj\Debug\net8.0\21.SubArrayWithGivenSum.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\obj\Debug\net8.0\21.SubArrayWithGivenSum.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\21.SubArrayWithGivenSum\obj\Debug\net8.0\ref\21.SubArrayWithGivenSum.dll

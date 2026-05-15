@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\bin\Debug\net8.0\1.OperationsInArray.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\bin\Debug\net8.0\1.OperationsInArray.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\bin\Debug\net8.0\1.OperationsInArray.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\bin\Debug\net8.0\1.OperationsInArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\bin\Debug\net8.0\1.OperationsInArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\obj\Debug\net8.0\1.OperationsInArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\obj\Debug\net8.0\1.OperationsInArray.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\obj\Debug\net8.0\1.OperationsInArray.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\obj\Debug\net8.0\1.OperationsInArray.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\obj\Debug\net8.0\1.OperationsInArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\obj\Debug\net8.0\refint\1.OperationsInArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\obj\Debug\net8.0\1.OperationsInArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\obj\Debug\net8.0\1.OperationsInArray.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\1.OperationsInArray\obj\Debug\net8.0\ref\1.OperationsInArray.dll

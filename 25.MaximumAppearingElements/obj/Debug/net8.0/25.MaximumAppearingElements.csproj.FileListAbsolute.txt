@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\bin\Debug\net8.0\25.MaximumAppearingElements.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\bin\Debug\net8.0\25.MaximumAppearingElements.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\bin\Debug\net8.0\25.MaximumAppearingElements.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\bin\Debug\net8.0\25.MaximumAppearingElements.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\bin\Debug\net8.0\25.MaximumAppearingElements.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\obj\Debug\net8.0\25.MaximumAppearingElements.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\obj\Debug\net8.0\25.MaximumAppearingElements.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\obj\Debug\net8.0\25.MaximumAppearingElements.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\obj\Debug\net8.0\25.MaximumAppearingElements.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\obj\Debug\net8.0\25.MaximumAppearingElements.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\obj\Debug\net8.0\refint\25.MaximumAppearingElements.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\obj\Debug\net8.0\25.MaximumAppearingElements.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\obj\Debug\net8.0\25.MaximumAppearingElements.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\25.MaximumAppearingElements\obj\Debug\net8.0\ref\25.MaximumAppearingElements.dll

@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\bin\Debug\net8.0\26.MaxIndexDiff.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\bin\Debug\net8.0\26.MaxIndexDiff.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\bin\Debug\net8.0\26.MaxIndexDiff.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\bin\Debug\net8.0\26.MaxIndexDiff.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\bin\Debug\net8.0\26.MaxIndexDiff.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\obj\Debug\net8.0\26.MaxIndexDiff.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\obj\Debug\net8.0\26.MaxIndexDiff.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\obj\Debug\net8.0\26.MaxIndexDiff.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\obj\Debug\net8.0\26.MaxIndexDiff.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\obj\Debug\net8.0\26.MaxIndexDiff.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\obj\Debug\net8.0\refint\26.MaxIndexDiff.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\obj\Debug\net8.0\26.MaxIndexDiff.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\obj\Debug\net8.0\26.MaxIndexDiff.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\26.MaxIndexDiff\obj\Debug\net8.0\ref\26.MaxIndexDiff.dll

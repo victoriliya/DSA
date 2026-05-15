@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\bin\Debug\net8.0\7.TowerOfHanoi.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\bin\Debug\net8.0\7.TowerOfHanoi.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\bin\Debug\net8.0\7.TowerOfHanoi.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\bin\Debug\net8.0\7.TowerOfHanoi.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\bin\Debug\net8.0\7.TowerOfHanoi.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\obj\Debug\net8.0\7.TowerOfHanoi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\obj\Debug\net8.0\7.TowerOfHanoi.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\obj\Debug\net8.0\7.TowerOfHanoi.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\obj\Debug\net8.0\7.TowerOfHanoi.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\obj\Debug\net8.0\7.TowerOfHanoi.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\obj\Debug\net8.0\refint\7.TowerOfHanoi.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\obj\Debug\net8.0\7.TowerOfHanoi.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\obj\Debug\net8.0\7.TowerOfHanoi.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.TowerOfHanoi\obj\Debug\net8.0\ref\7.TowerOfHanoi.dll

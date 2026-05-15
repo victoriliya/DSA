@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\bin\Debug\net8.0\23.MinimiumFlips.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\bin\Debug\net8.0\23.MinimiumFlips.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\bin\Debug\net8.0\23.MinimiumFlips.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\bin\Debug\net8.0\23.MinimiumFlips.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\bin\Debug\net8.0\23.MinimiumFlips.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\obj\Debug\net8.0\23.MinimiumFlips.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\obj\Debug\net8.0\23.MinimiumFlips.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\obj\Debug\net8.0\23.MinimiumFlips.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\obj\Debug\net8.0\23.MinimiumFlips.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\obj\Debug\net8.0\23.MinimiumFlips.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\obj\Debug\net8.0\refint\23.MinimiumFlips.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\obj\Debug\net8.0\23.MinimiumFlips.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\obj\Debug\net8.0\23.MinimiumFlips.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\23.MinimiumFlips\obj\Debug\net8.0\ref\23.MinimiumFlips.dll

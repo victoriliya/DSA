@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\bin\Debug\net8.0\8.JosephusProblem.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\bin\Debug\net8.0\8.JosephusProblem.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\bin\Debug\net8.0\8.JosephusProblem.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\bin\Debug\net8.0\8.JosephusProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\bin\Debug\net8.0\8.JosephusProblem.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\obj\Debug\net8.0\8.JosephusProblem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\obj\Debug\net8.0\8.JosephusProblem.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\obj\Debug\net8.0\8.JosephusProblem.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\obj\Debug\net8.0\8.JosephusProblem.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\obj\Debug\net8.0\8.JosephusProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\obj\Debug\net8.0\refint\8.JosephusProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\obj\Debug\net8.0\8.JosephusProblem.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\obj\Debug\net8.0\8.JosephusProblem.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.JosephusProblem\obj\Debug\net8.0\ref\8.JosephusProblem.dll

@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\bin\Debug\net8.0\5.ReverseAnArray.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\bin\Debug\net8.0\5.ReverseAnArray.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\bin\Debug\net8.0\5.ReverseAnArray.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\bin\Debug\net8.0\5.ReverseAnArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\bin\Debug\net8.0\5.ReverseAnArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\obj\Debug\net8.0\5.ReverseAnArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\obj\Debug\net8.0\5.ReverseAnArray.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\obj\Debug\net8.0\5.ReverseAnArray.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\obj\Debug\net8.0\5.ReverseAnArray.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\obj\Debug\net8.0\5.ReverseAnArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\obj\Debug\net8.0\refint\5.ReverseAnArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\obj\Debug\net8.0\5.ReverseAnArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\obj\Debug\net8.0\5.ReverseAnArray.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.ReverseAnArray\obj\Debug\net8.0\ref\5.ReverseAnArray.dll

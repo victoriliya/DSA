@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\bin\Debug\net8.0\18.MaxCircularSubArray.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\bin\Debug\net8.0\18.MaxCircularSubArray.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\bin\Debug\net8.0\18.MaxCircularSubArray.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\bin\Debug\net8.0\18.MaxCircularSubArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\bin\Debug\net8.0\18.MaxCircularSubArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\obj\Debug\net8.0\18.MaxCircularSubArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\obj\Debug\net8.0\18.MaxCircularSubArray.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\obj\Debug\net8.0\18.MaxCircularSubArray.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\obj\Debug\net8.0\18.MaxCircularSubArray.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\obj\Debug\net8.0\18.MaxCircularSubArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\obj\Debug\net8.0\refint\18.MaxCircularSubArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\obj\Debug\net8.0\18.MaxCircularSubArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\obj\Debug\net8.0\18.MaxCircularSubArray.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\18.MaxCircularSubArray\obj\Debug\net8.0\ref\18.MaxCircularSubArray.dll

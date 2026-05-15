@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\bin\Debug\net8.0\15.TrappingRainProblem.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\bin\Debug\net8.0\15.TrappingRainProblem.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\bin\Debug\net8.0\15.TrappingRainProblem.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\bin\Debug\net8.0\15.TrappingRainProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\bin\Debug\net8.0\15.TrappingRainProblem.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\obj\Debug\net8.0\15.TrappingRainProblem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\obj\Debug\net8.0\15.TrappingRainProblem.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\obj\Debug\net8.0\15.TrappingRainProblem.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\obj\Debug\net8.0\15.TrappingRainProblem.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\obj\Debug\net8.0\15.TrappingRainProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\obj\Debug\net8.0\refint\15.TrappingRainProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\obj\Debug\net8.0\15.TrappingRainProblem.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\obj\Debug\net8.0\15.TrappingRainProblem.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\15.TrappingRainProblem\obj\Debug\net8.0\ref\15.TrappingRainProblem.dll

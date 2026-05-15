@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\bin\Debug\net8.0\5.RopeCuttingProblem.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\bin\Debug\net8.0\5.RopeCuttingProblem.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\bin\Debug\net8.0\5.RopeCuttingProblem.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\bin\Debug\net8.0\5.RopeCuttingProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\bin\Debug\net8.0\5.RopeCuttingProblem.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\obj\Debug\net8.0\5.RopeCuttingProblem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\obj\Debug\net8.0\5.RopeCuttingProblem.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\obj\Debug\net8.0\5.RopeCuttingProblem.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\obj\Debug\net8.0\5.RopeCuttingProblem.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\obj\Debug\net8.0\5.RopeCuttingProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\obj\Debug\net8.0\refint\5.RopeCuttingProblem.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\obj\Debug\net8.0\5.RopeCuttingProblem.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\obj\Debug\net8.0\5.RopeCuttingProblem.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\5.RopeCuttingProblem\obj\Debug\net8.0\ref\5.RopeCuttingProblem.dll

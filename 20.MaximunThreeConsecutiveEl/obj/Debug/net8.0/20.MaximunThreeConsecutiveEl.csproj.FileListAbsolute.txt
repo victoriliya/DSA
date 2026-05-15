@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\bin\Debug\net8.0\20.MaximunThreeConsecutiveEl.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\bin\Debug\net8.0\20.MaximunThreeConsecutiveEl.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\bin\Debug\net8.0\20.MaximunThreeConsecutiveEl.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\bin\Debug\net8.0\20.MaximunThreeConsecutiveEl.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\bin\Debug\net8.0\20.MaximunThreeConsecutiveEl.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\obj\Debug\net8.0\20.MaximunThreeConsecutiveEl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\obj\Debug\net8.0\20.MaximunThreeConsecutiveEl.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\obj\Debug\net8.0\20.MaximunThreeConsecutiveEl.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\obj\Debug\net8.0\20.MaximunThreeConsecutiveEl.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\obj\Debug\net8.0\20.MaximunThreeConsecutiveEl.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\obj\Debug\net8.0\refint\20.MaximunThreeConsecutiveEl.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\obj\Debug\net8.0\20.MaximunThreeConsecutiveEl.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\obj\Debug\net8.0\20.MaximunThreeConsecutiveEl.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\20.MaximunThreeConsecutiveEl\obj\Debug\net8.0\ref\20.MaximunThreeConsecutiveEl.dll

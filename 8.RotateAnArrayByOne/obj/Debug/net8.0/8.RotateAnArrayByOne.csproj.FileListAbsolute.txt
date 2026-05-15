@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\bin\Debug\net8.0\8.RotateAnArrayByOne.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\bin\Debug\net8.0\8.RotateAnArrayByOne.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\bin\Debug\net8.0\8.RotateAnArrayByOne.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\bin\Debug\net8.0\8.RotateAnArrayByOne.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\bin\Debug\net8.0\8.RotateAnArrayByOne.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\obj\Debug\net8.0\8.RotateAnArrayByOne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\obj\Debug\net8.0\8.RotateAnArrayByOne.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\obj\Debug\net8.0\8.RotateAnArrayByOne.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\obj\Debug\net8.0\8.RotateAnArrayByOne.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\obj\Debug\net8.0\8.RotateAnArrayByOne.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\obj\Debug\net8.0\refint\8.RotateAnArrayByOne.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\obj\Debug\net8.0\8.RotateAnArrayByOne.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\obj\Debug\net8.0\8.RotateAnArrayByOne.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\8.RotateAnArrayByOne\obj\Debug\net8.0\ref\8.RotateAnArrayByOne.dll

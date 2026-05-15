@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\bin\Debug\net8.0\4.CheckIfAnArrayIsSorted.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\bin\Debug\net8.0\4.CheckIfAnArrayIsSorted.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\bin\Debug\net8.0\4.CheckIfAnArrayIsSorted.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\bin\Debug\net8.0\4.CheckIfAnArrayIsSorted.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\bin\Debug\net8.0\4.CheckIfAnArrayIsSorted.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\obj\Debug\net8.0\4.CheckIfAnArrayIsSorted.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\obj\Debug\net8.0\4.CheckIfAnArrayIsSorted.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\obj\Debug\net8.0\4.CheckIfAnArrayIsSorted.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\obj\Debug\net8.0\4.CheckIfAnArrayIsSorted.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\obj\Debug\net8.0\4.CheckIfAnArrayIsSorted.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\obj\Debug\net8.0\refint\4.CheckIfAnArrayIsSorted.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\obj\Debug\net8.0\4.CheckIfAnArrayIsSorted.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\obj\Debug\net8.0\4.CheckIfAnArrayIsSorted.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.CheckIfAnArrayIsSorted\obj\Debug\net8.0\ref\4.CheckIfAnArrayIsSorted.dll

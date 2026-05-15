@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\bin\Debug\net8.0\19.MajorityElement.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\bin\Debug\net8.0\19.MajorityElement.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\bin\Debug\net8.0\19.MajorityElement.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\bin\Debug\net8.0\19.MajorityElement.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\bin\Debug\net8.0\19.MajorityElement.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\obj\Debug\net8.0\19.MajorityElement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\obj\Debug\net8.0\19.MajorityElement.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\obj\Debug\net8.0\19.MajorityElement.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\obj\Debug\net8.0\19.MajorityElement.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\obj\Debug\net8.0\19.MajorityElement.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\obj\Debug\net8.0\refint\19.MajorityElement.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\obj\Debug\net8.0\19.MajorityElement.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\obj\Debug\net8.0\19.MajorityElement.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\19.MajorityElement\obj\Debug\net8.0\ref\19.MajorityElement.dll

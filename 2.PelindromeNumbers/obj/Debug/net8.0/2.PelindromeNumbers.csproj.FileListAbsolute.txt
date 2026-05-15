@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\bin\Debug\net8.0\2.PelindromeNumbers.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\bin\Debug\net8.0\2.PelindromeNumbers.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\bin\Debug\net8.0\2.PelindromeNumbers.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\bin\Debug\net8.0\2.PelindromeNumbers.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\bin\Debug\net8.0\2.PelindromeNumbers.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\obj\Debug\net8.0\2.PelindromeNumbers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\obj\Debug\net8.0\2.PelindromeNumbers.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\obj\Debug\net8.0\2.PelindromeNumbers.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\obj\Debug\net8.0\2.PelindromeNumbers.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\obj\Debug\net8.0\2.PelindromeNumbers.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\obj\Debug\net8.0\refint\2.PelindromeNumbers.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\obj\Debug\net8.0\2.PelindromeNumbers.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\obj\Debug\net8.0\2.PelindromeNumbers.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.PelindromeNumbers\obj\Debug\net8.0\ref\2.PelindromeNumbers.dll

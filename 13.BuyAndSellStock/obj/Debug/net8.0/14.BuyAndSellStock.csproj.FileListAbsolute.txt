@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\bin\Debug\net8.0\14.BuyAndSellStock.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\bin\Debug\net8.0\14.BuyAndSellStock.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\bin\Debug\net8.0\14.BuyAndSellStock.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\bin\Debug\net8.0\14.BuyAndSellStock.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\bin\Debug\net8.0\14.BuyAndSellStock.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\obj\Debug\net8.0\14.BuyAndSellStock.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\obj\Debug\net8.0\14.BuyAndSellStock.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\obj\Debug\net8.0\14.BuyAndSellStock.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\obj\Debug\net8.0\14.BuyAndSellStock.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\obj\Debug\net8.0\14.BuyAndSellStock.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\obj\Debug\net8.0\refint\14.BuyAndSellStock.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\obj\Debug\net8.0\14.BuyAndSellStock.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\obj\Debug\net8.0\14.BuyAndSellStock.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\13.BuyAndSellStock\obj\Debug\net8.0\ref\14.BuyAndSellStock.dll

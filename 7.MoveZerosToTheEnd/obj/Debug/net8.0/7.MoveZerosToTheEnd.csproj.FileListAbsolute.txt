@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\bin\Debug\net8.0\7.MoveZerosToTheEnd.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\bin\Debug\net8.0\7.MoveZerosToTheEnd.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\bin\Debug\net8.0\7.MoveZerosToTheEnd.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\bin\Debug\net8.0\7.MoveZerosToTheEnd.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\bin\Debug\net8.0\7.MoveZerosToTheEnd.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\obj\Debug\net8.0\7.MoveZerosToTheEnd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\obj\Debug\net8.0\7.MoveZerosToTheEnd.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\obj\Debug\net8.0\7.MoveZerosToTheEnd.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\obj\Debug\net8.0\7.MoveZerosToTheEnd.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\obj\Debug\net8.0\7.MoveZerosToTheEnd.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\obj\Debug\net8.0\refint\7.MoveZerosToTheEnd.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\obj\Debug\net8.0\7.MoveZerosToTheEnd.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\obj\Debug\net8.0\7.MoveZerosToTheEnd.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\7.MoveZerosToTheEnd\obj\Debug\net8.0\ref\7.MoveZerosToTheEnd.dll

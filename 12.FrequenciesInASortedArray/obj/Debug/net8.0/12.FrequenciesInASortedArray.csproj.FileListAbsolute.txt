@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\bin\Debug\net8.0\12.FrequenciesInASortedArray.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\bin\Debug\net8.0\12.FrequenciesInASortedArray.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\bin\Debug\net8.0\12.FrequenciesInASortedArray.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\bin\Debug\net8.0\12.FrequenciesInASortedArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\bin\Debug\net8.0\12.FrequenciesInASortedArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\obj\Debug\net8.0\12.FrequenciesInASortedArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\obj\Debug\net8.0\12.FrequenciesInASortedArray.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\obj\Debug\net8.0\12.FrequenciesInASortedArray.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\obj\Debug\net8.0\12.FrequenciesInASortedArray.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\obj\Debug\net8.0\12.FrequenciesInASortedArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\obj\Debug\net8.0\refint\12.FrequenciesInASortedArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\obj\Debug\net8.0\12.FrequenciesInASortedArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\obj\Debug\net8.0\12.FrequenciesInASortedArray.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\12.FrequenciesInASortedArray\obj\Debug\net8.0\ref\12.FrequenciesInASortedArray.dll

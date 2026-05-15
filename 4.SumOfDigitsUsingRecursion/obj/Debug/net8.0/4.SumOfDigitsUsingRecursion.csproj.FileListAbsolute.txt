@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\bin\Debug\net8.0\4.SumOfDigitsUsingRecursion.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\bin\Debug\net8.0\4.SumOfDigitsUsingRecursion.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\bin\Debug\net8.0\4.SumOfDigitsUsingRecursion.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\bin\Debug\net8.0\4.SumOfDigitsUsingRecursion.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\bin\Debug\net8.0\4.SumOfDigitsUsingRecursion.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\obj\Debug\net8.0\4.SumOfDigitsUsingRecursion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\obj\Debug\net8.0\4.SumOfDigitsUsingRecursion.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\obj\Debug\net8.0\4.SumOfDigitsUsingRecursion.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\obj\Debug\net8.0\4.SumOfDigitsUsingRecursion.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\obj\Debug\net8.0\4.SumOfDigitsUsingRecursion.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\obj\Debug\net8.0\refint\4.SumOfDigitsUsingRecursion.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\obj\Debug\net8.0\4.SumOfDigitsUsingRecursion.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\obj\Debug\net8.0\4.SumOfDigitsUsingRecursion.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\4.SumOfDigitsUsingRecursion\obj\Debug\net8.0\ref\4.SumOfDigitsUsingRecursion.dll

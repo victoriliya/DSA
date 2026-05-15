@@ -1,0 +1,4 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\22.PrefixSum\obj\Debug\net8.0\22.PrefixSum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\22.PrefixSum\obj\Debug\net8.0\22.PrefixSum.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\22.PrefixSum\obj\Debug\net8.0\22.PrefixSum.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\22.PrefixSum\obj\Debug\net8.0\22.PrefixSum.csproj.CoreCompileInputs.cache

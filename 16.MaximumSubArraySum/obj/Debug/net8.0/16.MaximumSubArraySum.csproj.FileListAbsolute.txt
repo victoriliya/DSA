@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\bin\Debug\net8.0\16.MaximumSubArraySum.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\bin\Debug\net8.0\16.MaximumSubArraySum.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\bin\Debug\net8.0\16.MaximumSubArraySum.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\bin\Debug\net8.0\16.MaximumSubArraySum.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\bin\Debug\net8.0\16.MaximumSubArraySum.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\obj\Debug\net8.0\16.MaximumSubArraySum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\obj\Debug\net8.0\16.MaximumSubArraySum.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\obj\Debug\net8.0\16.MaximumSubArraySum.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\obj\Debug\net8.0\16.MaximumSubArraySum.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\obj\Debug\net8.0\16.MaximumSubArraySum.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\obj\Debug\net8.0\refint\16.MaximumSubArraySum.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\obj\Debug\net8.0\16.MaximumSubArraySum.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\obj\Debug\net8.0\16.MaximumSubArraySum.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\16.MaximumSubArraySum\obj\Debug\net8.0\ref\16.MaximumSubArraySum.dll

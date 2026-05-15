@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\bin\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\bin\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\bin\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\bin\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\bin\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\obj\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\obj\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\obj\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\obj\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\obj\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\obj\Debug\net8.0\refint\6.RemoveDuplicatesFromASortedArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\obj\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\obj\Debug\net8.0\6.RemoveDuplicatesFromASortedArray.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.RemoveDuplicatesFromASortedArray\obj\Debug\net8.0\ref\6.RemoveDuplicatesFromASortedArray.dll

@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\bin\Debug\net8.0\3.PelindromCheck.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\bin\Debug\net8.0\3.PelindromCheck.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\bin\Debug\net8.0\3.PelindromCheck.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\bin\Debug\net8.0\3.PelindromCheck.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\bin\Debug\net8.0\3.PelindromCheck.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\obj\Debug\net8.0\3.PelindromCheck.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\obj\Debug\net8.0\3.PelindromCheck.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\obj\Debug\net8.0\3.PelindromCheck.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\obj\Debug\net8.0\3.PelindromCheck.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\obj\Debug\net8.0\3.PelindromCheck.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\obj\Debug\net8.0\refint\3.PelindromCheck.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\obj\Debug\net8.0\3.PelindromCheck.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\obj\Debug\net8.0\3.PelindromCheck.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\3.PelindromCheck\obj\Debug\net8.0\ref\3.PelindromCheck.dll

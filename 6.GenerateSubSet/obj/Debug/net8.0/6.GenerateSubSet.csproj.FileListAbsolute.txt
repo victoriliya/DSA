@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\bin\Debug\net8.0\6.GenerateSubSet.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\bin\Debug\net8.0\6.GenerateSubSet.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\bin\Debug\net8.0\6.GenerateSubSet.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\bin\Debug\net8.0\6.GenerateSubSet.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\bin\Debug\net8.0\6.GenerateSubSet.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\obj\Debug\net8.0\6.GenerateSubSet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\obj\Debug\net8.0\6.GenerateSubSet.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\obj\Debug\net8.0\6.GenerateSubSet.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\obj\Debug\net8.0\6.GenerateSubSet.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\obj\Debug\net8.0\6.GenerateSubSet.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\obj\Debug\net8.0\refint\6.GenerateSubSet.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\obj\Debug\net8.0\6.GenerateSubSet.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\obj\Debug\net8.0\6.GenerateSubSet.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\6.GenerateSubSet\obj\Debug\net8.0\ref\6.GenerateSubSet.dll

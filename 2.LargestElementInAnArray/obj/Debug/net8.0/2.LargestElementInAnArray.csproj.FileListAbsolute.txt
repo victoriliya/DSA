@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\bin\Debug\net8.0\2.LargestElementInAnArray.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\bin\Debug\net8.0\2.LargestElementInAnArray.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\bin\Debug\net8.0\2.LargestElementInAnArray.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\bin\Debug\net8.0\2.LargestElementInAnArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\bin\Debug\net8.0\2.LargestElementInAnArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\obj\Debug\net8.0\2.LargestElementInAnArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\obj\Debug\net8.0\2.LargestElementInAnArray.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\obj\Debug\net8.0\2.LargestElementInAnArray.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\obj\Debug\net8.0\2.LargestElementInAnArray.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\obj\Debug\net8.0\2.LargestElementInAnArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\obj\Debug\net8.0\refint\2.LargestElementInAnArray.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\obj\Debug\net8.0\2.LargestElementInAnArray.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\obj\Debug\net8.0\2.LargestElementInAnArray.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.LargestElementInAnArray\obj\Debug\net8.0\ref\2.LargestElementInAnArray.dll

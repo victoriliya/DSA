@@ -1,0 +1,14 @@
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\bin\Debug\net8.0\2.NaturalNumberSum.exe
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\bin\Debug\net8.0\2.NaturalNumberSum.deps.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\bin\Debug\net8.0\2.NaturalNumberSum.runtimeconfig.json
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\bin\Debug\net8.0\2.NaturalNumberSum.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\bin\Debug\net8.0\2.NaturalNumberSum.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\obj\Debug\net8.0\2.NaturalNumberSum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\obj\Debug\net8.0\2.NaturalNumberSum.AssemblyInfoInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\obj\Debug\net8.0\2.NaturalNumberSum.AssemblyInfo.cs
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\obj\Debug\net8.0\2.NaturalNumberSum.csproj.CoreCompileInputs.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\obj\Debug\net8.0\2.NaturalNumberSum.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\obj\Debug\net8.0\refint\2.NaturalNumberSum.dll
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\obj\Debug\net8.0\2.NaturalNumberSum.pdb
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\obj\Debug\net8.0\2.NaturalNumberSum.genruntimeconfig.cache
+C:\Users\viliya\Desktop\DataStructureAndAlgorithm\2.NaturalNumberSum\obj\Debug\net8.0\ref\2.NaturalNumberSum.dll
